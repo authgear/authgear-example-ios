@@ -1,0 +1,15 @@
+{
+  "originHash" : "7de5d46997c2a770075d4f023cb68b4cddfacc95a351edde91c01aa4d33c79eb",
+  "pins" : [
+    {
+      "identity" : "authgear-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/authgear/authgear-sdk-ios.git",
+      "state" : {
+        "revision" : "4bc2d679ad0f0fd415716f9accb5dd05cfd95487",
+        "version" : "2.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

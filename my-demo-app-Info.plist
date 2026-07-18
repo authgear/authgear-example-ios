@@ -11,7 +11,7 @@
 			<string>CFBundleURLTypes</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>com.example.authgeardemo://host/path</string>
+				<string>com.example.authgeardemo</string>
 			</array>
 		</dict>
 	</array>
