@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/authgear/authgear-sdk-ios.git",
       "state" : {
-        "revision" : "4bc2d679ad0f0fd415716f9accb5dd05cfd95487",
-        "version" : "2.0.0"
+        "revision" : "15c824fef4fad8ccc38e85c223721c5089ea57c2",
+        "version" : "4.0.0"
       }
     }
   ],
