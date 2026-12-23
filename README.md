@@ -15,7 +15,7 @@ Clone this repo and import the project to Xcode.
 
 - Xcode 16 or later (Swift 6 language mode)
 - iOS 17.0 or later deployment target
-- Authgear iOS SDK 2.0.0 (resolved automatically via Swift Package Manager)
+- Authgear iOS SDK 4.0.0 (resolved automatically via Swift Package Manager)
 
 ### Configuration
 
